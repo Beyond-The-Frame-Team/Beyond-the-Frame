@@ -8,7 +8,7 @@
 ## 👥 Team Members
 | Name | Role |
 | :--- | :--- |
-| **Reda Mahmoud Said Khalil** | Director & Scriptwriter |
+| **Reda Mahmoud Said Khalil** | Team Leader, Director & Scriptwriter |
 | **Ahmed Mohamed Barakat Ahmed** | Cinematographer & Video Editor |
 | **Nourhan Abdelaziz Saber Saad** | Concept Creator & Cinematographer |
 
@@ -29,7 +29,7 @@
 ---
 
 ## 🛠️ Roles & Responsibilities
-* **Reda Mahmoud Saeid Khalil:** Directed the documentary, wrote the script, and led the creative storytelling vision from pre-production to final cut.
+* **Reda Mahmoud Said Khalil:** Led the team and coordinated project milestones, directed the documentary, wrote the script, and guided the creative storytelling vision from pre-production to final cut.
 * **Ahmed Mohamed Barakat Ahmed:** Handled on-location cinematography and filming, and executed the post-production video editing and assembly.
 * **Nourhan Abdelaziz Saber Saad:** Developed the core concept of the project and co-handled on-location cinematography and filming.
 
